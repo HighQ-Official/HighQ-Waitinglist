@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HYQ - Get Early Access</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter and a serif for headers -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<style data-purpose="typography">
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, .serif-font {
+      font-family: 'Instrument Serif', serif;
+    }
+  </style>
+<style data-purpose="background-gradient">
+    /* Subtle background effect matching the soft aesthetic */
+    body {
+      background: radial-gradient(circle at top, #fdfdfd 0%, #f7f9fa 100%);
+    }
+  </style>
+</head>
+<body class="text-[#1a1a1a] min-h-screen">
+<!-- BEGIN: MainHeader -->
+<header class="pt-12 pb-10 px-4 sm:px-6 flex flex-col items-center text-center">
+<!-- Logo -->
+<div class="w-24 h-24 sm:w-28 sm:h-28 mb-8" data-purpose="logo">
+<img alt="HYQ logo" class="w-full h-full object-contain" src="logo 2.svg" />
+</div>
+<!-- Heading Group -->
+<h1 class="text-4xl sm:text-5xl md:text-6xl mb-4 tracking-tight">Get early access</h1>
+<p class="text-gray-500 max-w-xl sm:max-w-lg mx-auto leading-relaxed text-sm md:text-base px-2 sm:px-0">
+      We're getting close. Sign up to get early access to HYQ and start building your viral waitlist.
+    </p>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: SignupSection -->
+<section class="max-w-xl mx-auto px-4 sm:px-6 mb-12">
+<form id="signup-form" class="flex flex-col sm:flex-row items-stretch gap-3" data-purpose="signup-bar">
+  <div class="flex-1 bg-[#efefef] rounded-full border border-gray-200 shadow-sm">
+    <input id="signup-email" name="email" class="w-full bg-transparent border-none focus:ring-0 px-4 py-3 text-sm placeholder-gray-400 rounded-full" placeholder="Your email address" type="email" required aria-label="Email address" />
+  </div>
+  <button type="submit" class="w-full sm:w-auto bg-[#1a1a1a] text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-black transition-colors">
+        Join waitlist
+      </button>
+</form>
+<p id="signup-message" class="mt-4 text-sm text-[#1a1a1a] font-bold text-center hidden"></p>
+<!-- Social Proof -->
+<div class="flex items-center justify-center mt-8 gap-3" data-purpose="social-proof">
+<div class="relative flex h-4 w-4 items-center justify-center">
+<span class="absolute inline-flex h-full w-full rounded-full bg-[#1a1a1a]/20 animate-ping"></span>
+<span class="relative inline-flex h-2 w-2 rounded-full bg-[#1a1a1a]"></span>
+</div>
+<p class="text-xs sm:text-sm text-gray-500 font-medium">Join <span id="social-proof-count">0</span>+ waiting</p>
+</div>
+</section>
+<!-- END: SignupSection -->
+<!-- BEGIN: CountdownSection -->
+<section class="max-w-3xl mx-auto px-4 sm:px-6 mb-24">
+<div class="flex flex-wrap justify-center items-center gap-2 sm:gap-3">
+<!-- Days -->
+<div class="flex flex-col items-center w-16 sm:w-18">
+<div class="bg-[#f2f2f2] w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center mb-2">
+<span class="countdown-value text-lg sm:text-xl font-medium" id="countdown-days">0</span>
+</div>
+<span class="text-[9px] sm:text-[10px] tracking-widest text-gray-400 uppercase font-bold">Days</span>
+</div>
+<span class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">:</span>
+<!-- Hours -->
+<div class="flex flex-col items-center w-16 sm:w-18">
+<div class="bg-[#f2f2f2] w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center mb-2">
+<span class="countdown-value text-lg sm:text-xl font-medium" id="countdown-hours">0</span>
+</div>
+<span class="text-[9px] sm:text-[10px] tracking-widest text-gray-400 uppercase font-bold">Hours</span>
+</div>
+<span class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">:</span>
+<!-- Minutes -->
+<div class="flex flex-col items-center w-16 sm:w-18">
+<div class="bg-[#f2f2f2] w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center mb-2">
+<span class="countdown-value text-lg sm:text-xl font-medium" id="countdown-minutes">0</span>
+</div>
+<span class="text-[9px] sm:text-[10px] tracking-widest text-gray-400 uppercase font-bold">Minutes</span>
+</div>
+<span class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">:</span>
+<!-- Seconds -->
+<div class="flex flex-col items-center w-16 sm:w-18">
+<div class="bg-[#f2f2f2] w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center mb-2">
+<span class="countdown-value text-lg sm:text-xl font-medium" id="countdown-seconds">0</span>
+</div>
+<span class="text-[9px] sm:text-[10px] tracking-widest text-gray-400 uppercase font-bold">Seconds</span>
+</div>
+</div>
+</section>
+<!-- END: CountdownSection -->
+<!-- BEGIN: FAQSection -->
+<section class="max-w-2xl mx-auto px-6 mb-32">
+<div class="text-center mb-12">
+<h2 class="text-4xl md:text-5xl mb-4">Frequently asked questions</h2>
+<p class="text-gray-500 text-sm md:text-base">
+        Everything you need to know about HighQ. Find<br class="hidden md:block"/> answers to the most common questions below.
+      </p>
+</div>
+<!-- FAQ Accordion List -->
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<div class="bg-[#f2f2f2] rounded-[2rem] p-8" data-purpose="faq-item">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-medium">What is HighQ?</h3>
+<button class="bg-[#1a1a1a] text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors" aria-expanded="true" type="button">
+<svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+</button>
+</div>
+<p class="faq-answer text-gray-500 text-sm leading-relaxed max-w-lg">
+          HighQ is an AI-powered study platform that transforms notes, PDFs, study documents, and past questions into quizzes, flashcards, summaries, and smart learning tools.
+        </p>
+</div>
+<!-- FAQ Item 2 -->
+<div class="bg-[#f2f2f2] rounded-[2rem] p-8" data-purpose="faq-item">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-medium">When will HighQ officially launch?</h3>
+<button class="bg-[#1a1a1a] text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors" aria-expanded="true" type="button">
+<svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+</button>
+</div>
+<p class="faq-answer text-gray-500 text-sm leading-relaxed max-w-lg">
+          The official launch date will be Saturday August 1st, 2026. Follow HighQ on social media to stay updated on more information.
+        </p>
+</div>
+<!-- FAQ Item 3 -->
+<div class="bg-[#f2f2f2] rounded-[2rem] p-8" data-purpose="faq-item">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-medium">What problem is HighQ solving?</h3>
+<button class="bg-[#1a1a1a] text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors" aria-expanded="true" type="button">
+<svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+</button>
+</div>
+<p class="faq-answer text-gray-500 text-sm leading-relaxed max-w-lg">
+          Many students forget what they study because traditional notes are difficult to revise effectively. HighQ makes learning active, faster, and easier to retain.
+        </p>
+</div>
+<!-- FAQ Item 4 -->
+<div class="bg-[#f2f2f2] rounded-[2rem] p-8" data-purpose="faq-item">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-medium">Who is HighQ designed for?</h3>
+<button class="bg-[#1a1a1a] text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors" aria-expanded="true" type="button">
+<svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+</button>
+</div>
+<p class="faq-answer text-gray-500 text-sm leading-relaxed max-w-lg">
+          HighQ is designed for secondary school students, university students, exam candidates, upskilling adults, and anyone looking to study smarter.
+        </p>
+</div>
+<!-- FAQ Item 5 -->
+<div class="bg-[#f2f2f2] rounded-[2rem] p-8" data-purpose="faq-item">
+<div class="flex justify-between items-center">
+<h3 class="text-lg font-medium">How does HighQ work?</h3>
+<button class="bg-[#1a1a1a] text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors" aria-expanded="false" type="button">
+<svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 24 24" width="12"><line x1="12" x2="12" y1="5" y2="19"></line><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+</button>
+</div>
+<p class="faq-answer hidden text-gray-500 text-sm leading-relaxed max-w-lg">
+          Users upload study materials like PDFs, notes, photos, or past questions, and HighQ instantly generates study tools from them, helping them become obtain mastery at what they learn.
+        </p>
+</div>
+</div>
+</section>
+<!-- END: FAQSection -->
+<script>
+  document.querySelectorAll('[data-purpose="faq-item"]').forEach((item) => {
+    const button = item.querySelector('button[type="button"]');
+    const answer = item.querySelector('.faq-answer');
+    if (!button || !answer) return;
+
+    button.addEventListener('click', () => {
+      const isExpanded = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!isExpanded));
+      answer.classList.toggle('hidden');
+
+      const svg = button.querySelector('svg');
+      if (!svg) return;
+      svg.innerHTML = isExpanded
+        ? '<line x1="5" x2="19" y1="12" y2="12"></line><line x1="12" x2="12" y1="5" y2="19"></line>'
+        : '<line x1="5" x2="19" y1="12" y2="12"></line>';
+    });
+  });
+
+  const countdown = () => {
+    const target = new Date('2026-08-01T00:00:00');
+    const now = new Date();
+    const diff = target - now;
+    const daysEl = document.getElementById('countdown-days');
+    const hoursEl = document.getElementById('countdown-hours');
+    const minutesEl = document.getElementById('countdown-minutes');
+    const secondsEl = document.getElementById('countdown-seconds');
+
+    if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+    if (diff <= 0) {
+      daysEl.textContent = '0';
+      hoursEl.textContent = '0';
+      minutesEl.textContent = '0';
+      secondsEl.textContent = '0';
+      return;
+    }
+
+    const seconds = Math.floor(diff / 1000) % 60;
+    const minutes = Math.floor(diff / (1000 * 60)) % 60;
+    const hours = Math.floor(diff / (1000 * 60 * 60)) % 24;
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+    daysEl.textContent = String(days);
+    hoursEl.textContent = String(hours).padStart(2, '0');
+    minutesEl.textContent = String(minutes).padStart(2, '0');
+    secondsEl.textContent = String(seconds).padStart(2, '0');
+  };
+
+  countdown();
+  setInterval(countdown, 1000);
+
+  const INSFORGE_URL = 'https://5vzvqz9u.us-east.insforge.app';
+  const ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3OC0xMjM0LTU2NzgtOTBhYi1jZGVmMTIzNDU2NzgiLCJlbWFpbCI6ImFub25AaW5zZm9yZ2UuY29tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg0OTM5MjJ9.k-KjYds9-ZepYTnnbmCSrfOIX5NfqMppynSQt9AuLRo';
+
+  const signupForm = document.getElementById('signup-form');
+  const signupEmail = document.getElementById('signup-email');
+  const signupMessage = document.getElementById('signup-message');
+  const socialProofCount = document.getElementById('social-proof-count');
+
+  async function loadSignupCount() {
+    try {
+      const res = await fetch(`${INSFORGE_URL}/rest/v1/waitlist?select=count`, {
+        headers: { apikey: ANON_KEY, Authorization: `Bearer ${ANON_KEY}` }
+      });
+      const contentRange = res.headers.get('content-range');
+      signupCount = contentRange ? parseInt(contentRange.split('/')[1], 10) || 0 : 0;
+    } catch {
+      signupCount = 0;
+    }
+    if (socialProofCount) {
+      socialProofCount.textContent = signupCount.toString();
+    }
+  }
+
+  let signupCount = 0;
+  loadSignupCount();
+
+  if (signupForm && signupEmail && signupMessage) {
+    signupForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const email = signupEmail.value.trim();
+
+      signupMessage.classList.add('hidden');
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        signupMessage.textContent = 'Please enter a valid email address.';
+        signupMessage.className = 'mt-4 text-sm text-[#d14343] font-bold text-center';
+        signupMessage.classList.remove('hidden');
+        signupEmail.focus();
+        return;
+      }
+
+      try {
+        const res = await fetch(`${INSFORGE_URL}/rest/v1/waitlist`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            apikey: ANON_KEY,
+            Authorization: `Bearer ${ANON_KEY}`
+          },
+          body: JSON.stringify({ email })
+        });
+
+        if (!res.ok && res.status !== 409) {
+          throw new Error('Server error');
+        }
+
+        signupCount += 1;
+        if (socialProofCount) {
+          socialProofCount.textContent = signupCount.toString();
+        }
+
+        signupMessage.textContent = 'Thanks for joining our waitlist, expect something great soon!';
+        signupMessage.className = 'mt-4 text-sm text-[#1a1a1a] font-bold text-center';
+        signupMessage.classList.remove('hidden');
+        signupForm.reset();
+      } catch {
+        signupMessage.textContent = 'Something went wrong. Please try again.';
+        signupMessage.className = 'mt-4 text-sm text-[#d14343] font-bold text-center';
+        signupMessage.classList.remove('hidden');
+      }
+    });
+  }
+</script>
+<!-- BEGIN: Footer -->
+<footer class="pb-16 text-center">
+<p class="text-xs text-gray-400 font-medium">
+      © 2026 HYQ.<span class="text-black">Study Anything, Know Everything</span>
+</p>
+</footer>
+<!-- END: Footer -->
+</body></html>
